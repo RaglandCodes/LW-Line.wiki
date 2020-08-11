@@ -1,6 +1,6 @@
 (⚠️ This is not yet followed. )
 ## Source
-- Create only by admin
+- Created only by admin
 - Has info collected by humans
 - 1 source can have multiple feeds for which it provides more information
 - Example source : BBC
